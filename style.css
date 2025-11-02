@@ -1,0 +1,109 @@
+@import url('https://fonts.googleapis.com/css2?family=Mozilla+Headline:wght@200..700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+    text-align: center;
+    font-family: sans-serif;
+}
+
+body h1{
+    padding: 20px;
+    color: rgb(255, 255, 255);
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: 2;
+    animation: pulse-glow 4s ease-in-out infinite;
+    font-family: 'Mozilla Headline', sans-serif;   
+    font-size: 60px;
+    color: #fff; 
+    text-align: center;
+    animation: glow 1s ease-in-out infinite alternate;
+}
+
+@keyframes glow {
+    from {
+        /* The glow starts subtle */
+        text-shadow:
+            0 0 10px #fff,
+            0 0 20px #fff,
+            0 0 30px #0acfe9, /* A pink/magenta color */
+            0 0 40px #10d1eb,
+            0 0 50px #0cacf7,
+            0 0 60px #06d8e7,
+            0 0 70px #0fa8f0;
+    }
+    to {
+        /* The glow is more intense at the end */
+        text-shadow:
+            0 0 20px #fff,
+            0 0 30px #0db2e4,
+            0 0 40px #ff4da6,
+            0 0 50px #0ac0e0,
+            0 0 60px #0cb7eb,
+            0 0 70px #ff4da6,
+            0 0 80px #ff4da6;
+    }
+}
+
+.main_container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.backgroundvideo{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -2;
+}
+
+.backgroundcover{
+    background-color: rgba(0, 0, 0, 0.3);
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
+}
+
+.contentdigitalclock{
+    background-color: rgba(0, 0, 0, 0.5);
+    border-radius: 10px;
+    
+}
+
+.clock{
+    color: white;
+    padding: 10px;
+    text-shadow:
+        0 0 7px #fff,
+        0 0 10px #fff,
+        0 0 21px #fff,
+        0 0 42px #0fa, /* A vibrant green-cyan color */
+        0 0 82px #0fa,
+        0 0 92px #0fa,
+        0 0 102px #0fa,
+        0 0 151px #0fa;
+    font-size: 100px;
+}
+
+
+.date{
+    color: white;
+    padding: 10px;
+    font-size: 30px;
+    font-family: 'Mozilla Headline';
+}
